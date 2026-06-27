@@ -1,0 +1,178 @@
+.page {
+  min-height: 100vh;
+  background: #eeeeee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 190px;
+}
+
+.main-title {
+  font-size: 72px;
+  font-weight: 700;
+  color: #0d80dc;
+  margin: 0;
+}
+
+.todo-card {
+  width: 313px;
+  min-height: 463px;
+  background: #ffffff;
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+.card-header {
+  height: 147px;
+  background-image: url("../assets/flowers.svg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.time-box {
+  position: absolute;
+  right: 20px;
+  bottom: 15px;
+  color: white;
+  text-align: right;
+}
+
+.time-box p {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.time-box h2 {
+  margin: 0;
+  font-size: 34px;
+  line-height: 1;
+  font-weight: 800;
+}
+
+.input-row {
+  display: flex;
+  gap: 8px;
+  padding: 18px 21px 14px;
+}
+
+.input-box {
+  flex: 1;
+  height: 36px;
+  background: #eef1f3;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  gap: 8px;
+}
+
+.input-check {
+  width: 16px;
+  height: 16px;
+  background: #21e6ae;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.input-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 12px;
+  color: #333333;
+}
+
+.input-box input::placeholder {
+  color: #999999;
+}
+
+.add-btn {
+  width: 64px;
+  height: 36px;
+  background: #21e6ae;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 28px;
+  font-weight: 300;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.todo-list {
+  list-style: none;
+  margin: 0;
+  padding: 3px 21px 20px;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.todo-info h3 {
+  margin: 0 0 3px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #222222;
+}
+
+.todo-info p {
+  margin: 0;
+  font-size: 12px;
+  color: #999999;
+}
+
+.todo-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.circle {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #21e6ae;
+  border-radius: 50%;
+  background: white;
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+.circle.checked {
+  background: #21e6ae;
+}
+
+.trash {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  width: 16px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.trash img {
+  width: 14px;
+  height: 16px;
+  display: block;
+}
